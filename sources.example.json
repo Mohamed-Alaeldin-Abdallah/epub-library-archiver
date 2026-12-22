@@ -1,0 +1,14 @@
+{
+  "download_folder": "",
+  "user_agent": "epub-archiver/1.0 (personal use; contact: you@example.com)",
+  "api_site": {
+    "base_url": "https://library.example.org",
+    "api_base_url": "",
+    "source_name": "Example Library"
+  },
+  "html_site": {
+    "base_url": "https://archive.example.org",
+    "source_name": "Example Archive"
+  },
+  "preferred_categories": []
+}

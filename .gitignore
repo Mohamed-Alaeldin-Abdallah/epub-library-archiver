@@ -1,0 +1,26 @@
+# Local settings: site addresses and personal paths
+sources.json
+api_map.json
+
+# Downloaded content: never publish
+library/
+*.epub
+*.rar
+*.bok
+*.part
+
+# Local run data
+logs/
+*_state.json
+discovery_debug.json
+*_report.txt
+deleted_empty_folders.txt
+
+# Python / editors / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
